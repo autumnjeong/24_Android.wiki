@@ -4,4 +4,4 @@
 
 4. ROM, RAM 메모리 정리하기
 
-5. 오류 cause: zip end header not found - .gradle파일 삭제, 안드로이드 스튜디오 삭제 후 재 설치!
+5. 오류 cause: zip end header not found - .gradle(C:\Users\COMPUTER\.gradle\wrapper\dists)파일 삭제, 안드로이드 스튜디오 삭제 후 재 설치!

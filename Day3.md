@@ -12,3 +12,5 @@
 
 7. 4가지 상태 : 실행(active), 일시정지(Pause), 정지(stop), 불실행(Inactive)
 --> onCreate(), onStart(), onRestart(), onResume(), onPause(), onStop(), onDestrory()
+
+과제 : EditView 로 입력 받은 값을 TextView로 출력하시오

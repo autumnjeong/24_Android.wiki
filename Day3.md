@@ -5,3 +5,10 @@
 3. 로그 클래스 : 
 
 4. 클레스의 구성요소 : 
+
+5. static : 
+
+6. 콜백 함수 : 
+
+7. 4가지 상태 : 실행(active), 일시정지(Pause), 정지(stop), 불실행(Inactive)
+--> onCreate(), onStart(), onRestart(), onResume(), onPause(), onStop(), onDestrory()

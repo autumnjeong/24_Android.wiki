@@ -1,3 +1,9 @@
+## 앱 아이콘
+![image](https://github.com/user-attachments/assets/3b036c74-b970-47e7-9331-38a72f34c935)
+
+## 실행 첫 화면
+![image](https://github.com/user-attachments/assets/b1d2177e-672d-42d1-9527-2450bfbc74fb)
+
 ## 회원가입 화면
 ![image](https://github.com/user-attachments/assets/7fb898db-1aae-4304-a4d8-08c516910fcb)
 

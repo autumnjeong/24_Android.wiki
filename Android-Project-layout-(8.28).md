@@ -11,3 +11,5 @@
 
 ## 작성 화면
 ![image](https://github.com/user-attachments/assets/5b1446ef-d83d-4067-aa04-e767f43f9c36)
+
+## 타이머 화면
